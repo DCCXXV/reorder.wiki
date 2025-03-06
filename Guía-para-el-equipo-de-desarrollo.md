@@ -14,3 +14,6 @@
     - Si usan VSCode instalar las siguientes extensiones(Extension Pack for Java, Spring Boot Extension Pack, Lombok, Prettier, Live share (no creo que usemos esta pero no esta mal para programar varios a la vez, recordar commitear con coautores si haceis esto))
 - Control de versiones: Instalar [GitHub Desktop](https://desktop.github.com/download/) (obligatorio, facilitara mucho el control de ramas)
 - [DBeaver](https://dbeaver.io/download/) (Opcional, lo recomiendo interactuar con la BD en MariaDB (funciona con cualquiera, pero solo es para ver no para iniciar el server), aunque en principio no debería de hacer falta)
+
+## _Desployment_
+- Desplegaremos la página usando [Railway](https://railway.com)
