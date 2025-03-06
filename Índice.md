@@ -1,0 +1,1 @@
+- [Guía para el equipo de desarrollo](https://github.com/DCCXXV/reorder/wiki/Gu%C3%ADa-para-el-equipo-de-desarrollo)
