@@ -1,13 +1,13 @@
-
 ## Stack
 ### Frontend
 - HTML5, CSS3, Javascript (documentación muy buena en [MDN Web Docs](https://developer.mozilla.org/es/))
+- [Thymeleaf](https://www.thymeleaf.org) (Motor de templating en java para hacer html dinámico, [Guía de 5 minutos](https://www.thymeleaf.org/doc/articles/standarddialect5minutes.html)
 - Theming con [daisy UI](https://daisyui.com/) (Libreria de componentes css)
 - [HTMX](https://htmx.org) (Ajax y websockets desde html)
 
 ### Backend
-- Java Spring boot con Maven (descargar [Maven](https://dlcdn.apache.org/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.zip) y java (jdk) si no tienen)
-- Base de datos: H2 para desarrollo y testing (va en memoria, no hay que hacer nada extra para que funcione) y MariaDB para producción
+- Java Spring boot con Maven (descargar [Maven](https://dlcdn.apache.org/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.zip) y java (jdk17) si no tienen)
+- Base de datos: H2 para desarrollo y testing (va en memoria, no hay que hacer nada extra para que funcione) y [MariaDB](https://mariadb.org/download/?t=mariadb&p=mariadb&r=11.7.2&os=windows&cpu=x86_64&pkg=msi&mirror=raiolanetworks) para producción, [Guía de instalación](https://mariadb.com/kb/en/installing-mariadb-msi-packages-on-windows/)
 
 ## Herramientas
 - Editor: cualquiera ([VSCode](https://code.visualstudio.com/) recomendado, [intelliJ](https://www.jetbrains.com/idea/) si quieren mejor debug pero es más pesado)
