@@ -15,5 +15,5 @@
 - Control de versiones: Instalar [GitHub Desktop](https://desktop.github.com/download/) (obligatorio, facilitara mucho el control de ramas)
 - [DBeaver](https://dbeaver.io/download/) (Opcional, lo recomiendo interactuar con la BD en MariaDB (funciona con cualquiera, pero solo es para ver no para iniciar el server), aunque en principio no debería de hacer falta)
 
-## _Desployment_
+## _Deployment_
 - Desplegaremos la página usando [Railway](https://railway.com)
