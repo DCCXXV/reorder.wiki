@@ -22,5 +22,7 @@
 - Pruebas de sistema con [REST Assured](https://rest-assured.io/) + [TestContainers](https://testcontainers.com/)
 - Pruebas de aceptación con [Cucumber](https://cucumber.io/) + [Selenium](https://www.selenium.dev/)
 
+Las pruebas se realizarán usando [Aqua](https://www.jetbrains.com/aqua/), una IDE enfocada a la automatización de tests.
+
 ### _Deployment_
 - Desplegaremos la página usando [Railway](https://railway.com)
