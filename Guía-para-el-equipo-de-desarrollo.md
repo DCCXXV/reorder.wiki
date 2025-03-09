@@ -24,5 +24,8 @@
 
 Las pruebas se realizarán usando [Aqua](https://www.jetbrains.com/aqua/), una IDE enfocada a la automatización de tests.
 
+### Integración Continua (CI)
+Se utilizará GitHub Actions
+
 ### _Deployment_
 - Desplegaremos la página usando [Railway](https://railway.com)
