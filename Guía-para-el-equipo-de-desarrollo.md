@@ -19,8 +19,8 @@
 ### _Testing_
 - Pruebas de unidad con [JUnit 5](https://junit.org/junit5/) + [Mockito](https://site.mockito.org/)
 - Pruebas de integración con Spring Test
-- Pruebas de sistema con [REST Assured](https://rest-assured.io/) + [TestContainers](https://testcontainers.com/)
-- Pruebas de aceptación con [Cucumber](https://cucumber.io/) + [Selenium](https://www.selenium.dev/)
+- Pruebas de sistema con [Karate](https://karatelabs.github.io/karate/) + [TestContainers](https://testcontainers.com/)
+- Pruebas de aceptación con [Cucumber](https://cucumber.io/) + Pruebas manuales
 
 Las pruebas se realizarán usando [Aqua](https://www.jetbrains.com/aqua/), una IDE enfocada a la automatización de tests.
 
