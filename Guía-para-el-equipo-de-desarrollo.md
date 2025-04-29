@@ -6,7 +6,7 @@
 - [HTMX](https://htmx.org) (Ajax y websockets desde html)
 
 ### Backend
-- Java Spring Boot con Maven (descargar [Maven](https://dlcdn.apache.org/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.zip) y java (jdk17) si no tienen)
+- Java Spring Boot con Maven (descargar [Maven](https://dlcdn.apache.org/maven/maven-3/3.9.9/binaries/apache-maven-3.9.9-bin.zip) y java (jdk21) si no tienen)
 - Base de datos: H2 para desarrollo y testing (va en memoria, no hay que hacer nada extra para que funcione) y [MariaDB](https://mariadb.org/download/?t=mariadb&p=mariadb&r=11.7.2&os=windows&cpu=x86_64&pkg=msi&mirror=raiolanetworks) para producción, [Guía de instalación](https://mariadb.com/kb/en/installing-mariadb-msi-packages-on-windows/)
 
 ## Herramientas
@@ -18,11 +18,8 @@
 
 ### _Testing_
 - Pruebas de unidad con [JUnit 5](https://junit.org/junit5/) + [Mockito](https://site.mockito.org/)
-- Pruebas de integración con Spring Test
-- Pruebas de sistema con [Karate](https://karatelabs.github.io/karate/) + [TestContainers](https://testcontainers.com/)
-- Pruebas de aceptación con [Cucumber](https://cucumber.io/) + Pruebas manuales
-
-Las pruebas se realizarán usando [Aqua](https://www.jetbrains.com/aqua/), una IDE enfocada a la automatización de tests.
+- Pruebas de integración con Spring Test + [Karate](https://karatelabs.github.io/karate/) + [TestContainers](https://testcontainers.com/)
+- Pruebas de sistema y aceptación manuales
 
 ### Integración Continua (CI)
 Se utilizará GitHub Actions
